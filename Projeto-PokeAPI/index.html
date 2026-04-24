@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Projeto PokeAPI</title>
+</head>
+<body class="h-[80vh] w-full bg-[url('../img/bg.png')] bg-cover bg-center bg-no-repeat shadow-lg overflow-hidden">
+
+    <section class="adivinhePokemon">
+        <div id="divGaleriaPokemon" class="brightness-0 ml-75 mt-40" ></div>
+        <div class="flex-col center justify-center w-150 ml-50 items-center">
+            <div >
+                <input type="text" id="inputPokemon" placeholder="Digite o nome desse Pokémon." class="shadow border bg-zinc-50 p-8 w-full text-xl mb-1 rounded-xl" ></div>
+            <div>
+                <button
+                    id="btnConfirmar" class="shadow border bg-zinc-50 p-8 w-[85%] font-bold py-3 rounded-xl shadow-md transition-all active:scale-95">
+                    Confirmar Chute
+                </button>
+                <button
+                    id="btnDica" class="shadow border bg-zinc-50 p-8 w-[14%] font-bold py-3 rounded-xl shadow-md transition-all active:scale-95">
+                    ?
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
