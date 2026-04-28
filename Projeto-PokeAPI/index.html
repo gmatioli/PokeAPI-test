@@ -4,23 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @font-face {
+            font-family: 'Pokemon';
+            src: url(./font/Pokemon\ Solid.ttf) format('truetype');
+        }
+        @theme {
+            --font-pokemon: 'Pokemon', sans-serif;
+        }
+    </style>
     <title>Projeto PokeAPI</title>
 </head>
-<body class="h-[80vh] w-full bg-[url('../img/bg.png')] bg-cover bg-center bg-no-repeat shadow-lg overflow-hidden">
+<body class="h-screen w-full bg-[url('../img/bg.png')] bg-cover bg-center bg-no-repeat shadow-lg overflow-hidden ">
 
     <section class="adivinhePokemon">
-        <div id="divGaleriaPokemon" class="brightness-0 ml-75 mt-40" ></div>
-        <div class="flex-col center justify-center w-150 ml-50 items-center">
+        <div id="divGaleriaPokemon" class="brightness-0 ml-50 mt-10" ></div>
+        <div class="flex-col center justify-center w-150 ml-30 items-center">
             <div >
                 <input type="text" id="inputPokemon" placeholder="Digite o nome desse Pokémon." class="shadow border bg-zinc-50 p-8 w-full text-xl mb-1 rounded-xl" ></div>
             <div>
                 <button
-                    id="btnConfirmar" class="shadow border bg-zinc-50 p-8 w-[85%] font-bold py-3 rounded-xl shadow-md transition-all active:scale-95">
+                    id="btnConfirmar" class="shadow border bg-green-400 p-8 w-[68%] font-bold py-3 rounded-xl transition-all active:scale-98">
                     Confirmar Chute
                 </button>
                 <button
-                    id="btnDica" class="shadow border bg-zinc-50 p-8 w-[14%] font-bold py-3 rounded-xl shadow-md transition-all active:scale-95">
+                    id="btnDica" class="shadow border bg-yellow-600 p-8 w-[15%] font-bold py-3 rounded-xl transition-all active:scale-98">
                     ?
+                </button>
+                <button id="btnPular" class="shadow border italic bg-red-900 p-8 w-[15%] font-bold py-3 rounded-xl transition-all active:scale-98">
+                    >>
                 </button>
             </div>
         </div>

@@ -22,26 +22,35 @@ async function obterPokemonAtual() {
         galeria.appendChild(novaImagem);
         
         const divGaleriaPokemon = document.getElementById("divGaleriaPokemon");
-        const inputPokemon = document.getElementById("inputPokemon")
+        let inputPokemon = document.getElementById("inputPokemon")
         const btnConfirmar = document.getElementById("btnConfirmar");
         const btnDica = document.getElementById("btnDica");
+        const btnPular = document.getElementById("btnPular");
 
-        btnConfirmar.addEventListener("click", (e) => {
+        btnConfirmar.addEventListener("click", async (e) => {
             e.preventDefault;
 
             if (inputPokemon.value.toLowerCase() == PokemonNome) {
-                console.log("Parabéns, voce acertou")
+                divGaleriaPokemon.classList.remove('brightness-0');
+                setTimeout(() => {
+                    alert("Parabéns, voce acertou");
+                    location.reload();
+                    inputPokemon.value = ""
+                }, 1000);
             }
         })
 
         btnDica.addEventListener("click", (e) => {
             e.preventDefault;
-            divGaleriaPokemon.classList.remove('brightness-0')
+            divGaleriaPokemon.classList.remove('brightness-0');
 
         })
-            
         
-
+        btnPular.addEventListener("click", () => {
+            alert("Que pena, Tente novamente");
+            inputPokemon.value = ""
+            location.reload();
+        })
     } catch (erro) {
         console.error("Erro ao buscar o valor:", erro);
     }
